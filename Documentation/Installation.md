@@ -8,10 +8,10 @@ You can verify if you're already good to go with the following commands:
 
 ```powershell
 php --version
-# PHP 8.5.5 (cli) (built: Apr  7 2026 19:24:35) (NTS Visual C++ 2022 x64)
+# PHP 8.6.1 (cli) (built: Dec 15 2026 21:34:17) (NTS Visual C++ 2026 x64)
 
 composer --version
-# Composer version 2.9.5 2026-01-29 11:40:53
+# Composer version 2.11.4 2026-12-09 16:36:26
 ```
 
 ## Installing with Composer package manager
