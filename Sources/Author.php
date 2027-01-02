@@ -19,7 +19,7 @@ class Author implements \JsonSerializable {
 	public string $ipAddress;
 
 	/**
-	 * The author's name. If you set it to `"viagra-test-123"`, Akismet will always return `true`.
+	 * The author's name. If you set it to `"akismet-guaranteed-spam"`, Akismet will always return `true`.
 	 */
 	public string $name;
 
@@ -41,7 +41,7 @@ class Author implements \JsonSerializable {
 	/**
 	 * Creates a new author.
 	 * @param string $ipAddress The author's IP address.
-	 * @param string $name The author's name. If you set it to `"viagra-test-123"`, Akismet will always return `true`.
+	 * @param string $name The author's name. If you set it to `"akismet-guaranteed-spam"`, Akismet will always return `true`.
 	 * @param string $email The author's mail address.
 	 * @param string|Uri $url The URL of the author's website.
 	 * @param string|AuthorRole $role The author's role. If you set it to `"administrator"`, Akismet will always return `false`.
